@@ -22,10 +22,10 @@ class Device {
     
     public Device(String name, double price) {
         if (name==null || name.isEmpty()) {
-            throw new Error("Имя не может быть пустым");
+            throw new IllegalArgumentException("Имя не может быть пустым");
         }
         if (price<=0) {
-            throw new Error("Цена должна быть больше нуля");
+            throw new IllegalArgumentException("Цена должна быть больше нуля");
         }
         this.name=name;
         this.price=price;
